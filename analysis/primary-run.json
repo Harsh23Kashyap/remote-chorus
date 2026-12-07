@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "code/run_study.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1.3536219160014298,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "runner_sha256": "75326608fad41defb3830140b5acff6e4a2bfb522ed6f6ca08d1c2433951912f"
+}

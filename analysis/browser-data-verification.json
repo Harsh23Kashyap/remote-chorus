@@ -1,0 +1,6 @@
+{
+  "cases": 162,
+  "all_inputs_exact": true,
+  "all_result_records_exact": true,
+  "browser_dynamic_math": "display only; all MSE, weights and decisions saved exact results"
+}

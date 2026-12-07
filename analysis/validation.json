@@ -1,0 +1,28 @@
+{
+  "sign_outcomes": 41472,
+  "cases": 162,
+  "kkt_coordinate_conditions": 756,
+  "budget_decisions": 648,
+  "exact": true,
+  "corruptions": [
+    {
+      "mutation": "covariance",
+      "rejected": true
+    },
+    {
+      "mutation": "weight",
+      "rejected": true
+    },
+    {
+      "mutation": "mse",
+      "rejected": true
+    },
+    {
+      "mutation": "decision",
+      "rejected": true
+    }
+  ],
+  "raw_sha256": "91678e8c2e181f4c4bccd7c99c8da1a0a6dd5fb1f588eb5e3f9f09ffc5b1b27b",
+  "elapsed_seconds": 2.0367880830017384,
+  "method": "complete sign enumeration and simplex KKT; no runner imports"
+}
