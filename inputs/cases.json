@@ -1,0 +1,7627 @@
+{
+  "schema": "shared-token-pooling-inputs-v1",
+  "tokens": 8,
+  "cases": [
+    {
+      "id": 1,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 2,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 3,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 4,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 5,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 6,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 7,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 8,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 9,
+      "devices": 2,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 10,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 11,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 12,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 13,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 14,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 15,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 16,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 17,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 18,
+      "devices": 2,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 19,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 20,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 21,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 22,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 23,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 24,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 25,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 26,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 27,
+      "devices": 2,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 28,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 29,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 30,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 31,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 32,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 33,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 34,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 35,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 36,
+      "devices": 2,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 37,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 38,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 39,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 40,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 41,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 42,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 43,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 44,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 45,
+      "devices": 2,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 46,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 47,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 48,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 49,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 50,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 51,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 52,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 53,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 54,
+      "devices": 2,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 55,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 56,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 57,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 58,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 59,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 60,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 61,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 62,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 63,
+      "devices": 4,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 64,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 65,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 66,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 67,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 68,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 69,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 70,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 71,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 72,
+      "devices": 4,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 73,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 74,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 75,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 76,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 77,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 78,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 79,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 80,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 81,
+      "devices": 4,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 82,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 83,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 84,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 85,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 86,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 87,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 88,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 89,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 90,
+      "devices": 4,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 91,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 92,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 93,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 94,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 95,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 96,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 97,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 98,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 99,
+      "devices": 4,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 100,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 101,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 102,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 103,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 104,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 105,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 106,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 107,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 108,
+      "devices": 4,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 109,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 110,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 111,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 112,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 113,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 114,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 115,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 116,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 117,
+      "devices": 8,
+      "profile": "uniform",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 118,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 119,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 120,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 121,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 122,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 123,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 124,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 125,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 126,
+      "devices": 8,
+      "profile": "rising",
+      "raw_attention_weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 127,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 128,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 129,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 130,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 131,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 132,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 133,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 134,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 135,
+      "devices": 8,
+      "profile": "spike",
+      "raw_attention_weights": [
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 136,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 137,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 138,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 139,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 140,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 141,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 142,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 143,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 144,
+      "devices": 8,
+      "profile": "alternating",
+      "raw_attention_weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 145,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 146,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 147,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 148,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 149,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 150,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 151,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 152,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 153,
+      "devices": 8,
+      "profile": "front_loaded",
+      "raw_attention_weights": [
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 154,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 155,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 156,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "flat",
+      "residual_scales": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 157,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 158,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 159,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "rising",
+      "residual_scales": [
+        "1/2",
+        "1/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    },
+    {
+      "id": 160,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "zero",
+      "residual_means": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 161,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "common",
+      "residual_means": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "id": 162,
+      "devices": 8,
+      "profile": "back_loaded",
+      "raw_attention_weights": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "owners": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_pattern": "alternating",
+      "residual_scales": [
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2",
+        "1/2",
+        "2"
+      ],
+      "bias_pattern": "alternating",
+      "residual_means": [
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4"
+      ]
+    }
+  ],
+  "mse_budgets": [
+    "1/32",
+    "1/16",
+    "1/8",
+    "1/4"
+  ],
+  "source_commit": "c959791453fb5627027825b019ab20ca9384e6ad"
+}

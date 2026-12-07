@@ -1,0 +1,9 @@
+{
+  "sealed_utc": "2026-12-07T22:59:30.892088+00:00",
+  "stage": "before_runner_implementation_and_scoring",
+  "sha256": {
+    "PROTOCOL.md": "d65b9756a87e1469ead6e108d0f015bbea24657b9bd750ae9b0d86470fb2d513",
+    "inputs/cases.json": "ca5cc3d2f968c60703cc3caaaa034fa17eb476c279c75fee545fa01fe133f307"
+  },
+  "cases": 162
+}
