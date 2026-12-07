@@ -1,0 +1,30 @@
+{
+  "scope": "SHA256 of reviewed allowlisted derivative; manifest excludes itself; no acquired paper/upstream code or private outreach",
+  "files": {
+    "build.py": "8e42ac555ba3c32f9ba0a39baff60f16631d1ba0e3d3ff2daf8089b4d9174294",
+    "LICENSE": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b",
+    "SOURCES.md": "630e05ba719c85502dd34c562733c008d892ad635c6b1f2cb6d523f38e0247ae",
+    "QUALITY.md": "719b6d611e8a13483973525308a3e0efe826ffaaa13024789e524cbf447754d4",
+    "README.md": "fde06dc640704c01ad53475f158edd7357124c03f693686388e9308b5f7e8f81",
+    "FINDINGS.md": "ff2f648906b45dfd6dc8a304d0a6f88295913b3fdb04fac9ac72ff13bb523848",
+    "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
+    "NOTICE.md": "81f33ec393ab63ceb55d6153c437fc26f20f6153fa85ec8b83787746cc082411",
+    "PROTOCOL.md": "d65b9756a87e1469ead6e108d0f015bbea24657b9bd750ae9b0d86470fb2d513",
+    "analysis/primary-run.json": "bab534833c464d8c0ac8c3c605d3230ea58b158ba7f0b972991d1db301648ee7",
+    "analysis/prospective-seal.json": "785bcff575fc4159ca51e62a01953974765da51e2bb957160bce279a33d0eb1e",
+    "analysis/replay.json": "520f32da0f9b0642e53dcfd2bdcec59c710f043d1cd2d6eb79190ef7a927794c",
+    "analysis/validation.json": "312e4bd211b1030195a0f966bd8af4f978f9dcae3b0637e7dda965f449a40bde",
+    "analysis/browser-data-verification.json": "e39a420b1f8d9aecea4ca4dd0f8cbed91b56cf8cf18c8d75e36784943666697a",
+    "website/study.json": "5034f2723c86902c8fc531cd82074a2166f6422bd385505d2fa56c0b723db260",
+    "website/index.html": "aa47715f5d86d40ffc328517ca2afda2a78b0f209950a0d153b878b5795498d5",
+    "website/404.html": "3ac69610535f9ea31bf53fdcbf0850f2baa867c2f53675cfc80f7a7a94978e84",
+    "website/style.css": "31fead82ebbd87f75ae804b4bd05fb97df45739b3194a3b9c0dd5bbd60083a04",
+    "website/app.2c9cb794c9e1a74a.js": "2c9cb794c9e1a74a5d3377c148ba3579c32232d0014ceaaec011d2732bd2c99a",
+    "code/run_study.py": "75326608fad41defb3830140b5acff6e4a2bfb522ed6f6ca08d1c2433951912f",
+    "code/check_study.py": "f39463f2c812016052663e421d5aad7d969560000054df42737c49974f708e2d",
+    "results/study.json": "91678e8c2e181f4c4bccd7c99c8da1a0a6dd5fb1f588eb5e3f9f09ffc5b1b27b",
+    "inputs/cases.json": "ca5cc3d2f968c60703cc3caaaa034fa17eb476c279c75fee545fa01fe133f307",
+    "src/app.js": "2c9cb794c9e1a74a5d3377c148ba3579c32232d0014ceaaec011d2732bd2c99a",
+    ".github/workflows/pages.yml": "e54a84b8a30d8de5479c7224bc54cd7f848471b750e111cd8d476f66fa54e24f"
+  }
+}
